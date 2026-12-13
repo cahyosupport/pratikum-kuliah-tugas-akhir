@@ -8,12 +8,19 @@ Aplikasi manajemen tugas kuliah menggunakan tech stack dari `dwicahyo1512/group-
 - **Database:** Drizzle ORM + Cloudflare D1 (SQLite)
 - **Tooling:** pnpm, oxlint, eslint, oxfmt, vue-tsc
 
-## Fitur (Coming Soon)
-- **Manajemen Tugas & Catatan Kuliah:** Tambah, edit, hapus, dan tandai status tugas (`todo`, `in_progress`, `done`) per mata kuliah beserta deadline.
-- **PWA & Offline Cache:** Akses catatan super cepat dari Home Screen HP dengan cache lokal dan App Shortcuts (*Tambah Tugas* / *Tugas Hari Ini*).
-- **Calendar Feed (`.ics`):** Sinkronisasi otomatis deadline tugas ke Google Calendar / Apple Calendar sehingga tampil di widget kalender bawaan HP.
-- **Pengingat Otomatis:** Notifikasi pengingat deadline lewat **Web Push Notification** (Cloudflare Cron Triggers) dan/atau integrasi **Bot Telegram / WhatsApp**.
-- **Endpoint Ringkasan Widget:** API ringan (`/api/tasks/widget`) untuk integrasi widget HP pihak ketiga (Android KWGT / iOS Scriptable).
+## Roadmap Fitur (Coming Soon)
+
+### Fase 1 — Core Web (Ringan)
+- 🟢 **Manajemen Tugas & Catatan Kuliah:** Tambah, edit, hapus, dan tandai status tugas (`todo`, `in_progress`, `done`) per mata kuliah beserta deadline.
+- 🟡 **PWA & Offline Cache:** Akses catatan super cepat dari Home Screen HP dengan cache lokal dan App Shortcuts (*Tambah Tugas* / *Tugas Hari Ini*).
+
+### Fase 2 — Integrasi & Notifikasi (Menengah)
+- 🟡 **Calendar Feed (`.ics`):** Sinkronisasi otomatis deadline tugas ke Google Calendar / Apple Calendar sehingga tampil di widget kalender bawaan HP.
+- 🟡 **Endpoint Ringkasan Widget:** API ringan (`/api/tasks/widget`) untuk sinkronisasi data ke widget pihak ketiga (Android KWGT / iOS Scriptable).
+- 🟠 **Pengingat Otomatis:** Notifikasi pengingat deadline lewat **Web Push Notification** (Cloudflare Cron Triggers) dan/atau integrasi **Bot Telegram / WhatsApp**.
+
+### Fase 3 — Native Mobile (Paling Kompleks)
+- 🔴 **Home Screen Widget (Capacitor):** Widget asli di Home Screen HP — *fitur tersulit karena tidak bisa murni web/HTML; harus membungkus aplikasi dengan Capacitor serta menulis kode native Android (Kotlin/Jetpack Glance) & iOS (Swift/WidgetKit).*
 
 ## Perintah Utama
 ```bash
