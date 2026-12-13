@@ -1,0 +1,46 @@
+/* Design Tokens - Locked Theme: Botanical Sage (Light Nixtio + Dark Vislume) */
+
+:root {
+  --color-primary: #15803D;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #DCFCE7;
+  --color-on-primary-soft: #166534;
+  --color-accent: #C2410C;
+  --color-accent-soft: #FFEDD5;
+  --color-background: #F3F6F4;
+  --color-foreground: #11221B;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #11221B;
+  --color-muted: #E9EFEA;
+  --color-muted-foreground: #465C52;
+  --color-border: #D9E2DC;
+  --color-destructive: #DC2626;
+  --color-on-destructive: #FFFFFF;
+  --color-ring: #15803D;
+  --font-heading: "Poppins", "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", "Plus Jakarta Sans", sans-serif;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+}
+
+.dark {
+  --color-primary: #34D399;
+  --color-on-primary: #080E0B;
+  --color-primary-soft: #102E22;
+  --color-on-primary-soft: #6EE7B7;
+  --color-accent: #FDBA74;
+  --color-accent-soft: #33190B;
+  --color-background: #080E0B;
+  --color-foreground: #ECFDF5;
+  --color-card: #101A15;
+  --color-card-foreground: #ECFDF5;
+  --color-muted: #17251E;
+  --color-muted-foreground: #8FB3A1;
+  --color-border: #21332A;
+  --color-ring: #34D399;
+}
