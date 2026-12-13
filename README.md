@@ -8,6 +8,13 @@ Aplikasi manajemen tugas kuliah menggunakan tech stack dari `dwicahyo1512/group-
 - **Database:** Drizzle ORM + Cloudflare D1 (SQLite)
 - **Tooling:** pnpm, oxlint, eslint, oxfmt, vue-tsc
 
+## Fitur (Coming Soon)
+- **Manajemen Tugas & Catatan Kuliah:** Tambah, edit, hapus, dan tandai status tugas (`todo`, `in_progress`, `done`) per mata kuliah beserta deadline.
+- **PWA & Offline Cache:** Akses catatan super cepat dari Home Screen HP dengan cache lokal dan App Shortcuts (*Tambah Tugas* / *Tugas Hari Ini*).
+- **Calendar Feed (`.ics`):** Sinkronisasi otomatis deadline tugas ke Google Calendar / Apple Calendar sehingga tampil di widget kalender bawaan HP.
+- **Pengingat Otomatis:** Notifikasi pengingat deadline lewat **Web Push Notification** (Cloudflare Cron Triggers) dan/atau integrasi **Bot Telegram / WhatsApp**.
+- **Endpoint Ringkasan Widget:** API ringan (`/api/tasks/widget`) untuk integrasi widget HP pihak ketiga (Android KWGT / iOS Scriptable).
+
 ## Perintah Utama
 ```bash
 pnpm dev              # Menjalankan dev server (Vite + Cloudflare Worker)
